@@ -1,0 +1,75 @@
+{
+    "$schema": "http://json-schema.org/draft-07/schema#",
+    "title": "ValidationOutput",
+    "type": "object",
+    "properties": {
+        "project_id": {
+            "type": "string"
+        },
+        "timestamp": {
+            "type": "string"
+        },
+        "confidence_score": {
+            "type": "number",
+            "minimum": 0,
+            "maximum": 100
+        },
+        "summary": {
+            "type": "string"
+        },
+        "flags": {
+            "type": "array",
+            "items": {
+                "type": "object",
+                "properties": {
+                    "severity": {
+                        "type": "string",
+                        "enum": [
+                            "Low",
+                            "Medium",
+                            "High",
+                            "Critical"
+                        ]
+                    },
+                    "description": {
+                        "type": "string"
+                    },
+                    "source": {
+                        "type": "string"
+                    }
+                }
+            }
+        },
+        "satellite_findings": {
+            "type": "object",
+            "properties": {
+                "ndvi_change": {
+                    "type": "number"
+                },
+                "fire_events_detected": {
+                    "type": "integer"
+                },
+                "land_use_consistency": {
+                    "type": "boolean"
+                }
+            }
+        },
+        "methodology_results": {
+            "type": "object",
+            "properties": {
+                "additionality_check": {
+                    "type": "string"
+                },
+                "baseline_plausibility": {
+                    "type": "string"
+                }
+            }
+        },
+        "evidence": {
+            "type": "array",
+            "items": {
+                "type": "string"
+            }
+        }
+    }
+}

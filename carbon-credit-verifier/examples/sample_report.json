@@ -1,0 +1,30 @@
+{
+    "project_id": "VCS123",
+    "project_name": "Amazonas REDD+ Preservation Project",
+    "timestamp": "2026-01-17 12:00:00",
+    "confidence_score": 82.5,
+    "summary": "Verification completed for Amazonas REDD+ Preservation Project. Project shows plausible additionality with vegetation is stable.",
+    "flags": [
+        {
+            "severity": "Medium",
+            "description": "Monitoring frequency is low (>= 2 years). Satellite data may reveal unrecorded loss.",
+            "source": "Methodology Check"
+        }
+    ],
+    "satellite_findings": {
+        "ndvi_change": -0.015,
+        "fire_events_detected": 0,
+        "land_use_consistency": true,
+        "raw_ndvi": 0.805
+    },
+    "methodology_results": {
+        "additionality_check": "Plausible",
+        "monitoring_check": "Standard"
+    },
+    "evidence": [
+        "Registry: Verra",
+        "Methodology: VM0007 REDD+ Methodology",
+        "Satellite Source: ESA Sentinel-2 (Synthetic)",
+        "Fire Source: NASA FIRMS (VIIRS/MODIS)"
+    ]
+}

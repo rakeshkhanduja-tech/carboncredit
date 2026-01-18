@@ -1,0 +1,5 @@
+{
+    "provider": "Google Gemini",
+    "api_key": "",
+    "model_name": "gemini-2.5-flash"
+}
